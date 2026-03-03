@@ -1,4 +1,4 @@
-📋 Project Plan: CampusTrends Analytics
+📋 Project Plan: Campus Trends Analytics
 
 > **Team:** _[Your team name]_  
 > **Semester:** Spring 2026  
