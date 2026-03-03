@@ -1,6 +1,6 @@
 📋 Project Plan: Campus Trends Analytics
 
-> **Team:** _[Your team name]_  
+> **Team:** Women In Stem
 > **Semester:** Spring 2026  
 > **Last Updated:** Feb 19, 2026
 
