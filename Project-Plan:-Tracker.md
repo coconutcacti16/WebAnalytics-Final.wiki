@@ -48,7 +48,7 @@
 | 1.3 | Set up GitHub Projects board | Leader | ✅  |
 | 1.4 | Create initial folder structure (`src/`, `sql/`, `data/`) | Leader | 🔲 |
 | 1.5 | Create `requirements.txt` and `.env.example` | Any member | 🔲 |
-| 1.6 | Write initial design doc in GitHub Wiki (Business problem & Data sources) | All | 🔲 |
+| 1.6 | Write initial design doc in GitHub Wiki (Business problem & Data sources) | All | ✅ |
 | 1.7 | Configure Discord/Slack webhook (optional) | Any member | 🔲 |
 | 1.8 | Each member clones repo and verifies access | All | 🔲 |
 
