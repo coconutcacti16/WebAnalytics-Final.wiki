@@ -3,7 +3,6 @@
 > **Team:** Women In Stem
 
 > **Semester:** Spring 2026  
-> **Last Updated:** Feb 19, 2026
 
 ---
 ## Team Roles
