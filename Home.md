@@ -1,5 +1,4 @@
-# CampusTrends Analytics Wiki
-Welcome to the CampusTrends Analytics project wiki!
+# F1 E-commerce Merchandise Analytics
 
 ## Pages
 - **[Project Plan](https://github.com/ft-tanvishah/WebAnalytics-Final/wiki/Project-Plan)** - Milestones, task breakdown, and team roles
