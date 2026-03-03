@@ -1,9 +1,9 @@
 # Design Doc  
-## 🏎Event-Driven Pricing Intelligence for F1 Merchandise Retailers💨
+## Event-Driven Pricing Intelligence for F1 Merchandise Retailers
 
 ---
 
-## 1️⃣ Business Problem
+## 1. Business Problem
 
 Formula 1 merchandise demand is highly event-driven. Race weekends, podium finishes, and championship momentum create short-term spikes in fan engagement and purchase intent.
 
@@ -21,7 +21,7 @@ How can a small F1 merchandise retailer use publicly available race data and com
 
 ---
 
-## 2️⃣ Use Case Scenario
+## 2. Use Case Scenario
 
 Following a Red Bull Racing podium finish:
 
@@ -39,7 +39,7 @@ This project builds a dashboard that links race events to competitor pricing beh
 
 ---
 
-## 3️⃣ Data Sources
+## 3. Data Sources
 
 ### A. Competitor E-Commerce Data (Scraped)
 
@@ -76,7 +76,7 @@ Source: Ergast Developer API (public F1 data)
 
 ---
 
-## 4️⃣ Analytical Approach
+## 4. Analytical Approach
 
 We integrate pricing snapshots with race event data using date-based joins and event-window indicators (e.g., race week, post-podium period).
 
@@ -91,7 +91,7 @@ The objective is not to build an autonomous agent, but to create a structured ev
 
 ---
 
-## 5️⃣ Scope
+## 5. Scope
 
 To ensure feasibility:
 
