@@ -23,7 +23,7 @@
 |-----------|-------------|----------|--------|
 | M0 | Form Project Group | Jan 20, 2026 | ✅ Done |
 | M1 | Project Initial Setup | Mar 3, 2026 | ✅ Todo |
-| M1.5 | Phase 0.5 - Midterm Presentation | Mar 17, 2026 |
+| M1.5 | Phase 0.5 - Midterm Presentation | Mar 17, 2026 | 🔲 Todo |
 | M2 | Phase 1 — Data & Design | Mar 24, 2026 | 🔲 Todo |
 | M3 | Phase 2 — Analysis & Web App | Apr 14, 2026 | 🔲 Todo |
 | M4 | Final Presentation & Report | May 5, 2026 | 🔲 Todo |
