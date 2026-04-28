@@ -12,7 +12,7 @@
 | **Project Leader** | Tanvi | Repo setup, task tracking, coordination |
 | **Data Engineer** | Emma | Scraping, CSV export, pipeline |
 | **Data Analyst** | Sabrina | Cleaning, validation, data quality |
-| **Database Admin** | _Member C_ | Snowflake setup, schema, data loading |
+| **Database Admin** | Tanvi | Snowflake setup, schema, data loading |
 | **Analytics Lead** | Hannah | Analysis modules, text analysis |
 | **Frontend Dev** | Arianna | Streamlit dashboard, deployment |
 ## Timeline Overview
