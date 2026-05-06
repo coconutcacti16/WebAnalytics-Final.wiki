@@ -76,9 +76,50 @@ This tool extracts community sentiment, discussions, and hype/controversy signal
 
 ---
 
+## Sentiment Analysis and Demand Signal Construction
+
+This component builds directly on the F1 Reddit scraper by transforming unstructured Reddit discussions into measurable demand signals. While the scraper captures high-engagement posts across race weekends, the objective here is to interpret what those discussions mean in a business context. Specifically, this stage extracts structured insights from fan sentiment and translates them into indicators that can inform pricing decisions.
+
+By focusing on the top 30 most upvoted posts per race weekend, the analysis isolates moments of peak fan attention. This ensures that the resulting signals reflect meaningful engagement rather than background noise, making them more relevant for understanding demand fluctuations in an event-driven retail environment.
+
+### Methodology
+
+An Aspect-Based Sentiment Analysis (ABSA) pipeline is applied to the Reddit data. Post titles are first processed using natural language processing techniques to break the text into meaningful components while preserving context.
+
+A structured set of aspects is then defined to align with the business problem:
+
+* Performance: wins, results, pace
+* Risk: crashes, penalties
+* Brand: drivers, teams
+* Commercial: merchandise, promotions
+
+Sentiment is calculated at the aspect level rather than at the overall post level. This allows a single post to contribute both positive and negative signals depending on what is being discussed.
+
+The results are aggregated across posts for each race weekend, incorporating both sentiment and engagement. Upvotes are used as a proxy for importance, producing weighted scores that reflect not only how fans feel, but also how much attention each topic receives.
+
+These outputs are then translated into higher-level demand indicators:
+
+* Hype Score: performance and brand-driven sentiment
+* Controversy Score: risk-related sentiment
+* Demand Score: combined signal representing overall fan-driven demand
+
+---
+
 ## Key Takeaways
 
 - **Event-Driven Demand:** Fan attention and purchase intent are highly episodic and concentrated around key race outcomes.
 - **Data Fusion is Essential:** Solving price-demand asynchronicity requires fusing structured product data with unstructured social/search signals.
 - **Proactive Scaling:** Predictive models and real-time scrapers enable a dynamic pricing engine to capture margin surplus that static pricing misses.
 - **Automated Response:** The infrastructure established across these modules provides the foundation for an automated system that detects events, probes price elasticity, and adjusts prices faster than competitors.
+
+---
+
+## Final Recommendations
+
+* Demand is event-driven ⟶ vendors should use dynamic pricing, adjusting prices by race weekend and focusing on high-demand races
+* Performance drives positive demand ⟶ vendors should raise prices after strong results to increase prices post-win and highlight the winning drivers in merchandise listings
+* Controversy drives attention but not purchases ⟶ vendors should avoid pricing increases based on controversy and instead use it for engagement or promotion
+* Demand is concentrated in a few key races ⟶ vendors should prioritize inventory and pricing strategies around high-impact race weekends
+* Demand is team-driven (top teams dominate) ⟶ vendors should segment pricing by team popularity, using premium pricing for top teams and competitive pricing for smaller teams
+* Apparel is the most consistent high-performing category ⟶ vendors should prioritize apparel inventory and optimize pricing for core items like jerseys and hoodies
+* Demand peaks in the post-race period ⟶ vendors should adjust prices immediately after races to capture peak demand and avoid early discounting
