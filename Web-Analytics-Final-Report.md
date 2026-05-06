@@ -39,6 +39,10 @@ This chart maps the historical price fluctuations of top F1 merchandise relative
 This visualization tracks the shifting demographic appeal of F1 merchandise over recent seasons. The results indicate a broadening fan base with a notable increase in the popularity of female-oriented and unisex products, suggesting that dynamic pricing strategies must account for a more diverse consumer demand profile.
 ![Gender Distribution Trends](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Analysis%20&%20Visuals/gender_distribution_trends.png)
 
+#### Visualization: Top Products per Team (2025)
+This visualization highlights the most successful merchandise for each F1 team during the 2025 season. The data underscores the direct link between on-track performance and product sell-through rates, with winning teams seeing significantly higher volume for their core apparel lines.
+![Top Products 2025](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Analysis%20&%20Visuals/top_products_per_team_2025.png)
+
 ---
 
 ## [F1 Product Prediction Models & Analysis](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Product%20Prediction%20Models%20%26%20Analysis)
