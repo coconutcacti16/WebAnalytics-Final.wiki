@@ -78,39 +78,46 @@ This tool extracts community sentiment, discussions, and hype/controversy signal
 
 ## Sentiment Analysis and Demand Signal Construction
 
-This component builds directly on the F1 Reddit scraper by transforming unstructured Reddit discussions into measurable demand signals. While the scraper captures high-engagement posts across race weekends, the objective here is to interpret what those discussions mean in a business context. Specifically, this stage extracts structured insights from fan sentiment and translates them into indicators that can inform pricing decisions.
+Building on the Reddit scraping pipeline, this phase transforms unstructured fan discussions into structured demand signals that can be used for pricing strategy. Using Aspect-Based Sentiment Analysis (ABSA), we extract not only overall sentiment but also the specific drivers of engagement, such as performance, controversy, and brand-related discussions.
 
-By focusing on the top 30 most upvoted posts per race weekend, the analysis isolates moments of peak fan attention. This ensures that the resulting signals reflect meaningful engagement rather than background noise, making them more relevant for understanding demand fluctuations in an event-driven retail environment.
+The process begins by scanning Reddit post titles for predefined aspects (e.g., driver, win, crash, hype). When an aspect is detected, a contextual window of surrounding words is analyzed to compute a sentiment polarity score. These aspect-level sentiments are then weighted by engagement (upvotes) to reflect both intensity and visibility of discussion. Finally, results are aggregated at the race level to construct composite metrics including Hype Score, Controversy Score, and an overall Demand Score.
 
-### Methodology
+## Demand Signal Insights
+**Demand Signal by Race**
+![Demand Signal](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/demand_signal_by_race.png)
 
-An Aspect-Based Sentiment Analysis (ABSA) pipeline is applied to the Reddit data. Post titles are first processed using natural language processing techniques to break the text into meaningful components while preserving context.
+The demand signal shows that fan interest is highly event-driven rather than evenly distributed across the season. Certain races, such as Miami and Abu Dhabi, exhibit strong spikes in demand, while others generate minimal engagement. This confirms that demand is concentrated around key race weekends and moments.
 
-A structured set of aspects is then defined to align with the business problem:
+**Hype vs. Controversy Positioning**
+![Hype vs Controversy](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/hype_vs_controversy.png)
 
-* Performance: wins, results, pace
-* Risk: crashes, penalties
-* Brand: drivers, teams
-* Commercial: merchandise, promotions
+This chart separates races based on whether attention is driven by positive hype (e.g., strong performances) or negative controversy (e.g., crashes or penalties). Most races cluster near low controversy, while a few outliers (such as Monaco) show high controversy with relatively low hype. This distinction highlights that not all engagement translates into positive demand.
 
-Sentiment is calculated at the aspect level rather than at the overall post level. This allows a single post to contribute both positive and negative signals depending on what is being discussed.
+**Average Sentiment by Aspect**
+![Aspect Sentiment](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/average_sentiment_by_aspect.png)
 
-The results are aggregated across posts for each race weekend, incorporating both sentiment and engagement. Upvotes are used as a proxy for importance, producing weighted scores that reflect not only how fans feel, but also how much attention each topic receives.
+Aspect-level sentiment reveals that performance-related topics such as “win,” “team,” and “pace” generate the strongest positive sentiment. In contrast, aspects such as “penalty” and “overtake” tend to be neutral or negative. This indicates that positive performance outcomes are the primary drivers of favorable fan engagement.
 
-These outputs are then translated into higher-level demand indicators:
+**Sentiment vs. Performance**
+![Sentiment vs Performance](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/sentiment_vs_performance.png)
 
-* Hype Score: performance and brand-driven sentiment
-* Controversy Score: risk-related sentiment
-* Demand Score: combined signal representing overall fan-driven demand
+Comparing sentiment with race performance shows a weak but observable relationship: strong performance can generate positive sentiment, but not consistently across all races. This suggests that narrative, media coverage, and unexpected events also play a role in shaping demand beyond pure results.
 
----
+### Network Analysis Insights
+**Driver Relationship Network**
+![Network Graph](../F1%20Reddit%20Sentiment%20Analysis/network_graphs/f1_relationship_graph.png)
 
-## Key Takeaways
+**Gephi Network Model**
+![Gephi Graph](../F1%20Reddit%20Sentiment%20Analysis/network_graphs/gephi_visual_model.png)
 
-- **Event-Driven Demand:** Fan attention and purchase intent are highly episodic and concentrated around key race outcomes.
-- **Data Fusion is Essential:** Solving price-demand asynchronicity requires fusing structured product data with unstructured social/search signals.
-- **Proactive Scaling:** Predictive models and real-time scrapers enable a dynamic pricing engine to capture margin surplus that static pricing misses.
-- **Automated Response:** The infrastructure established across these modules provides the foundation for an automated system that detects events, probes price elasticity, and adjusts prices faster than competitors.
+The network analysis visualizes how drivers and teams are discussed together within fan conversations. Highly connected nodes, such as Verstappen and Norris, indicate central figures in fan discourse, suggesting higher visibility and merchandising potential. Clusters reveal natural groupings of drivers and teams, which can inform bundling strategies and targeted promotions.
+
+## Key Findings
+* Demand is highly event-driven, with significant spikes around key race weekends
+* Performance generates the strongest positive sentiment and demand signals
+* Controversy drives attention but does not consistently translate into positive demand
+* Fan engagement is concentrated around a small set of highly visible drivers and teams
+* Demand is influenced by both performance outcomes and narrative-driven discussion
 
 ---
 
