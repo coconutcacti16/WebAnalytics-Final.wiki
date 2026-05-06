@@ -84,31 +84,31 @@ The process begins by scanning Reddit post titles for predefined aspects (e.g., 
 
 ## Demand Signal Insights
 **Demand Signal by Race**
-![Demand Signal](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/demand_signal_by_race.png)
+[Demand Signal](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/demand_signal_by_race.png)
 
 The demand signal shows that fan interest is highly event-driven rather than evenly distributed across the season. Certain races, such as Miami and Abu Dhabi, exhibit strong spikes in demand, while others generate minimal engagement. This confirms that demand is concentrated around key race weekends and moments.
 
 **Hype vs. Controversy Positioning**
-![Hype vs Controversy](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/hype_vs_controversy.png)
+[Hype vs Controversy](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/hype_vs_controversy.png)
 
 This chart separates races based on whether attention is driven by positive hype (e.g., strong performances) or negative controversy (e.g., crashes or penalties). Most races cluster near low controversy, while a few outliers (such as Monaco) show high controversy with relatively low hype. This distinction highlights that not all engagement translates into positive demand.
 
 **Average Sentiment by Aspect**
-![Aspect Sentiment](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/average_sentiment_by_aspect.png)
+[Aspect Sentiment](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/average_sentiment_by_aspect.png)
 
 Aspect-level sentiment reveals that performance-related topics such as “win,” “team,” and “pace” generate the strongest positive sentiment. In contrast, aspects such as “penalty” and “overtake” tend to be neutral or negative. This indicates that positive performance outcomes are the primary drivers of favorable fan engagement.
 
 **Sentiment vs. Performance**
-![Sentiment vs Performance](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/sentiment_vs_performance.png)
+[Sentiment vs Performance](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/sentiment_vs_performance.png)
 
 Comparing sentiment with race performance shows a weak but observable relationship: strong performance can generate positive sentiment, but not consistently across all races. This suggests that narrative, media coverage, and unexpected events also play a role in shaping demand beyond pure results.
 
 ### Network Analysis Insights
 **Driver Relationship Network**
-![Network Graph](../F1%20Reddit%20Sentiment%20Analysis/network_graphs/f1_relationship_graph.png)
+[Network Graph](../F1%20Reddit%20Sentiment%20Analysis/network_graphs/f1_relationship_graph.png)
 
 **Gephi Network Model**
-![Gephi Graph](../F1%20Reddit%20Sentiment%20Analysis/network_graphs/gephi_visual_model.png)
+[Gephi Graph](../F1%20Reddit%20Sentiment%20Analysis/network_graphs/gephi_visual_model.png)
 
 The network analysis visualizes how drivers and teams are discussed together within fan conversations. Highly connected nodes, such as Verstappen and Norris, indicate central figures in fan discourse, suggesting higher visibility and merchandising potential. Clusters reveal natural groupings of drivers and teams, which can inform bundling strategies and targeted promotions.
 
