@@ -2,7 +2,7 @@
 
 The Web Analytics Final Project addresses the business problem of structural revenue loss due to static pricing during high-velocity events. By creating an event-outcome data fusion architecture, we can shift to dynamic pricing based on real-time demand triggers. The following sections detail the data sources, analytical models, and scraping tools developed to solve this business problem.
 
-## F1 Google Trends & Analysis
+## [F1 Google Trends & Analysis](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Google%20Trends%20%26%20Analysis)
 
 This module captures the macroeconomic and search-driven demand signals by analyzing global F1 Google Trends from 2021-2025.
 
@@ -14,7 +14,7 @@ This module captures the macroeconomic and search-driven demand signals by analy
 
 ---
 
-## F1 Historical Product & Performance Data
+## [F1 Historical Product & Performance Data](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Historical%20Product%20%26%20Performance%20Data)
 
 This directory links specific product performance to F1 team race outcomes, establishing the historical baseline for demand-price elasticity.
 
@@ -23,7 +23,7 @@ This directory links specific product performance to F1 team race outcomes, esta
 
 ---
 
-## F1 Product Analysis & Visuals
+## [F1 Product Analysis & Visuals](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Product%20Analysis%20%26%20Visuals)
 
 This section focuses on the historical price dynamics, demographic distributions, and team-specific product trends that inform pricing strategy.
 
@@ -35,7 +35,7 @@ This section focuses on the historical price dynamics, demographic distributions
 
 ---
 
-## F1 Product Prediction Models & Analysis
+## [F1 Product Prediction Models & Analysis](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Product%20Prediction%20Models%20%26%20Analysis)
 
 This module operationalizes the data by forecasting future best-selling products using various machine learning models.
 
@@ -47,7 +47,7 @@ This module operationalizes the data by forecasting future best-selling products
 
 ---
 
-## F1 Reddit Scraper
+## [F1 Reddit Scraper](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Reddit%20scraper)
 
 This tool extracts community sentiment, discussions, and hype/controversy signals from social platforms.
 
@@ -56,7 +56,7 @@ This tool extracts community sentiment, discussions, and hype/controversy signal
 
 ---
 
-## F1 Schedule, Placement, and Products Scraper
+## [F1 Schedule, Placement, and Products Scraper](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Schedule:Placement:Products%20scraper)
 
 This folder contains the tactical tools used to construct the foundational datasets connecting physical products to real-world racing events.
 
