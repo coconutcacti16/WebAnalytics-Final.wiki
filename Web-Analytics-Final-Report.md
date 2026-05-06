@@ -1,1 +1,73 @@
-Space for the final report.
+# Web Analytics Final Report: Event-Driven Dynamic Pricing
+
+The Web Analytics Final Project addresses the business problem of structural revenue loss due to static pricing during high-velocity events. By creating an event-outcome data fusion architecture, we can shift to dynamic pricing based on real-time demand triggers. The following sections detail the data sources, analytical models, and scraping tools developed to solve this business problem.
+
+## F1 Google Trends & Analysis
+
+This module captures the macroeconomic and search-driven demand signals by analyzing global F1 Google Trends from 2021-2025.
+
+- **Content:** Contains aggregated monthly interest metrics, race weekend search trends, and top queries, along with python visualization scripts (`visualize_top_queries.py`).
+- **Business Value:** Identifying historical spikes in Top-of-Funnel (ToF) velocity during race weekends allows the dynamic pricing engine to anticipate demand curves. Understanding which queries spike during which events helps calibrate the web analytics integration for real-time monitoring.
+
+#### Visualization
+![Top Queries](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Google%20Trends%20&%20Analysis/f1_top_queries_visual_improved.png)
+
+---
+
+## F1 Historical Product & Performance Data
+
+This directory links specific product performance to F1 team race outcomes, establishing the historical baseline for demand-price elasticity.
+
+- **Content:** Contains the master product datasets (2021-2025) and the core scraping scripts (`f1_team_scraper.py`, `generate_team_results.py`) that map Amazon top products to race results.
+- **Business Value:** By fusing product metrics with race outcomes, the system trains its correlation logic (e.g., mapping a "Historic Win" to "Licensed Apparel"). This historical baseline is crucial for predicting the magnitude of the demand shift when a similar event occurs in real-time.
+
+---
+
+## F1 Product Analysis & Visuals
+
+This section focuses on the historical price dynamics, demographic distributions, and team-specific product trends that inform pricing strategy.
+
+- **Content:** Contains scripts (`analyze_prices.py`, `analyze_all_years.py`) and visualizations depicting historical price changes, combined price dynamics, and gender distribution trends.
+- **Business Value:** Provides the empirical evidence of how prices have historically behaved (or failed to behave) during events. Analyzing past price fluctuations and their impact on rank/demand helps establish the elasticity coefficients required for the real-time pricing engine's logic flow.
+
+#### Visualization
+![Historical Price Dynamics](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Analysis%20&%20Visuals/combined_historical_price_dynamics.png)
+
+---
+
+## F1 Product Prediction Models & Analysis
+
+This module operationalizes the data by forecasting future best-selling products using various machine learning models.
+
+- **Content:** Contains outputs from six different ML models (NN, XGBoost, KMeans, etc.) predicting 2026 top products, alongside the scripts that generated them (`predict_2026_nn.py`). 
+- **Business Value:** Predictive modeling moves the business from reactive to proactive inventory management. By forecasting which specific SKUs are most likely to experience demand surges, the system can prioritize these items for automated Price Probes and dynamic laddering during an event.
+
+#### Visualization
+![Model Comparison Matrix](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Prediction%20Models%20&%20Analysis/model_comparison_matrix.png)
+
+---
+
+## F1 Reddit Scraper
+
+This tool extracts community sentiment, discussions, and hype/controversy signals from social platforms.
+
+- **Content:** Contains raw Reddit text data (`F1_2025_Reddit_Data.csv`) and scraping tools (`reddit_scraper.py`, `historical_f1_scraper.py`) to extract unstructured fan sentiment.
+- **Business Value:** Social volume and sentiment act as the "Trigger Layer" in our architecture. By running Aspect-Based Sentiment Analysis on this data, the system can assess the magnitude and sentiment (Positive Win vs. Negative Disqualification) in real-time, executing Step A of the dynamic pricing engine logic.
+
+---
+
+## F1 Schedule, Placement, and Products Scraper
+
+This folder contains the tactical tools used to construct the foundational datasets connecting physical products to real-world racing events.
+
+- **Content:** Contains individual team-level combined data files and robust scraping/mapping scripts (`f1_team_scraper.py`, `generate_team_results.py`) with full test suites.
+- **Business Value:** Provides the automated pipeline required to continually ingest competitive information and event outcomes. Keeping the correlation layer updated with fresh placements and product rankings reduces Competitive Information Blindness and ensures the dynamic pricing engine relies on accurate, up-to-date data.
+
+---
+
+## Key Takeaways
+
+- **Event-Driven Demand:** Fan attention and purchase intent are highly episodic and concentrated around key race outcomes.
+- **Data Fusion is Essential:** Solving price-demand asynchronicity requires fusing structured product data with unstructured social/search signals.
+- **Proactive Scaling:** Predictive models and real-time scrapers enable a dynamic pricing engine to capture margin surplus that static pricing misses.
+- **Automated Response:** The infrastructure established across these modules provides the foundation for an automated system that detects events, probes price elasticity, and adjusts prices faster than competitors.
