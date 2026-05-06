@@ -2,16 +2,12 @@
 
 The Web Analytics Final Project addresses the business problem of structural revenue loss due to static pricing during high-velocity events. By creating an event-outcome data fusion architecture, we can shift to dynamic pricing based on real-time demand triggers. The following sections detail the data sources, analytical models, and scraping tools developed to solve this business problem.
 
-## [F1 Google Trends & Analysis](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Google%20Trends%20%26%20Analysis)
+## [F1 Schedule, Placement, and Products Scraper](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Schedule:Placement:Products%20scraper)
 
-This module captures the macroeconomic and search-driven demand signals by analyzing global F1 Google Trends from 2021-2025.
+This folder contains the tactical tools used to construct the foundational datasets connecting physical products to real-world racing events.
 
-- **Content:** Contains aggregated monthly interest metrics, race weekend search trends, and top queries, along with python visualization scripts (`visualize_top_queries.py`).
-- **Business Value:** Identifying historical spikes in Top-of-Funnel (ToF) velocity during race weekends allows the dynamic pricing engine to anticipate demand curves. Understanding which queries spike during which events helps calibrate the web analytics integration for real-time monitoring.
-
-#### Visualization: Top Queries
-This visualization illustrates the dominant global search queries related to F1 from 2021 to 2025 across Web, Shopping, and YouTube platforms. The analysis concludes that fan engagement and purchase intent are highly reactive, with massive spikes in specific driver or team searches tightly correlated with high-visibility race events.
-![Top Queries](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Google%20Trends%20&%20Analysis/f1_top_queries_visual_improved.png)
+- **Content:** Contains individual team-level combined data files and robust scraping/mapping scripts (`f1_team_scraper.py`, `generate_team_results.py`) with full test suites.
+- **Business Value:** Provides the automated pipeline required to continually ingest competitive information and event outcomes. Keeping the correlation layer updated with fresh placements and product rankings reduces Competitive Information Blindness and ensures the dynamic pricing engine relies on accurate, up-to-date data.
 
 ---
 
@@ -58,21 +54,25 @@ This matrix compares the performance metrics of six distinct machine learning ar
 
 ---
 
+## [F1 Google Trends & Analysis](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Google%20Trends%20%26%20Analysis)
+
+This module captures the macroeconomic and search-driven demand signals by analyzing global F1 Google Trends from 2021-2025.
+
+- **Content:** Contains aggregated monthly interest metrics, race weekend search trends, and top queries, along with python visualization scripts (`visualize_top_queries.py`).
+- **Business Value:** Identifying historical spikes in Top-of-Funnel (ToF) velocity during race weekends allows the dynamic pricing engine to anticipate demand curves. Understanding which queries spike during which events helps calibrate the web analytics integration for real-time monitoring.
+
+#### Visualization: Top Queries
+This visualization illustrates the dominant global search queries related to F1 from 2021 to 2025 across Web, Shopping, and YouTube platforms. The analysis concludes that fan engagement and purchase intent are highly reactive, with massive spikes in specific driver or team searches tightly correlated with high-visibility race events.
+![Top Queries](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Google%20Trends%20&%20Analysis/f1_top_queries_visual_improved.png)
+
+---
+
 ## [F1 Reddit Scraper](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Reddit%20scraper)
 
 This tool extracts community sentiment, discussions, and hype/controversy signals from social platforms.
 
 - **Content:** Contains raw Reddit text data (`F1_2025_Reddit_Data.csv`) and scraping tools (`reddit_scraper.py`, `historical_f1_scraper.py`) to extract unstructured fan sentiment.
 - **Business Value:** Social volume and sentiment act as the "Trigger Layer" in our architecture. By running Aspect-Based Sentiment Analysis on this data, the system can assess the magnitude and sentiment (Positive Win vs. Negative Disqualification) in real-time, executing Step A of the dynamic pricing engine logic.
-
----
-
-## [F1 Schedule, Placement, and Products Scraper](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Schedule:Placement:Products%20scraper)
-
-This folder contains the tactical tools used to construct the foundational datasets connecting physical products to real-world racing events.
-
-- **Content:** Contains individual team-level combined data files and robust scraping/mapping scripts (`f1_team_scraper.py`, `generate_team_results.py`) with full test suites.
-- **Business Value:** Provides the automated pipeline required to continually ingest competitive information and event outcomes. Keeping the correlation layer updated with fresh placements and product rankings reduces Competitive Information Blindness and ensures the dynamic pricing engine relies on accurate, up-to-date data.
 
 ---
 
