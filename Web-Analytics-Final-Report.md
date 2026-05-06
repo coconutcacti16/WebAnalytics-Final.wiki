@@ -84,7 +84,7 @@ The process begins by scanning Reddit post titles for predefined aspects (e.g., 
 
 ## Demand Signal Insights
 **Demand Signal by Race**
-[Demand Signal](../F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/demand_signal_by_race.png)
+![Demand Signal](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/demand_signal_by_race.png)
 
 The demand signal shows that fan interest is highly event-driven rather than evenly distributed across the season. Certain races, such as Miami and Abu Dhabi, exhibit strong spikes in demand, while others generate minimal engagement. This confirms that demand is concentrated around key race weekends and moments.
 
