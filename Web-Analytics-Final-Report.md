@@ -9,7 +9,8 @@ This module captures the macroeconomic and search-driven demand signals by analy
 - **Content:** Contains aggregated monthly interest metrics, race weekend search trends, and top queries, along with python visualization scripts (`visualize_top_queries.py`).
 - **Business Value:** Identifying historical spikes in Top-of-Funnel (ToF) velocity during race weekends allows the dynamic pricing engine to anticipate demand curves. Understanding which queries spike during which events helps calibrate the web analytics integration for real-time monitoring.
 
-#### Visualization
+#### Visualization: Top Queries
+This visualization illustrates the dominant global search queries related to F1 from 2021 to 2025 across Web, Shopping, and YouTube platforms. The analysis concludes that fan engagement and purchase intent are highly reactive, with massive spikes in specific driver or team searches tightly correlated with high-visibility race events.
 ![Top Queries](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Google%20Trends%20&%20Analysis/f1_top_queries_visual_improved.png)
 
 ---
@@ -30,8 +31,13 @@ This section focuses on the historical price dynamics, demographic distributions
 - **Content:** Contains scripts (`analyze_prices.py`, `analyze_all_years.py`) and visualizations depicting historical price changes, combined price dynamics, and gender distribution trends.
 - **Business Value:** Provides the empirical evidence of how prices have historically behaved (or failed to behave) during events. Analyzing past price fluctuations and their impact on rank/demand helps establish the elasticity coefficients required for the real-time pricing engine's logic flow.
 
-#### Visualization
+#### Visualization: Historical Price Dynamics
+This chart maps the historical price fluctuations of top F1 merchandise relative to major race weekends. The data reveals that retail prices have remained largely static despite massive demand surges during races, highlighting a significant "surplus capture failure" and lost margin opportunity for retailers.
 ![Historical Price Dynamics](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Analysis%20&%20Visuals/combined_historical_price_dynamics.png)
+
+#### Visualization: Gender Distribution Trends
+This visualization tracks the shifting demographic appeal of F1 merchandise over recent seasons. The results indicate a broadening fan base with a notable increase in the popularity of female-oriented and unisex products, suggesting that dynamic pricing strategies must account for a more diverse consumer demand profile.
+![Gender Distribution Trends](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Analysis%20&%20Visuals/gender_distribution_trends.png)
 
 ---
 
@@ -42,7 +48,8 @@ This module operationalizes the data by forecasting future best-selling products
 - **Content:** Contains outputs from six different ML models (NN, XGBoost, KMeans, etc.) predicting 2026 top products, alongside the scripts that generated them (`predict_2026_nn.py`). 
 - **Business Value:** Predictive modeling moves the business from reactive to proactive inventory management. By forecasting which specific SKUs are most likely to experience demand surges, the system can prioritize these items for automated Price Probes and dynamic laddering during an event.
 
-#### Visualization
+#### Visualization: Model Comparison Matrix
+This matrix compares the performance metrics of six distinct machine learning architectures (such as Neural Networks, XGBoost, and DBSCAN) used to forecast best-selling products. The analysis demonstrates that advanced models, particularly Neural Networks, yield the highest predictive accuracy, enabling retailers to proactively stage inventory for impending demand spikes.
 ![Model Comparison Matrix](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Prediction%20Models%20&%20Analysis/model_comparison_matrix.png)
 
 ---
