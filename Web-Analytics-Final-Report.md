@@ -76,13 +76,13 @@ This tool extracts community sentiment, discussions, and hype/controversy signal
 
 ---
 
-## Sentiment Analysis and Demand Signal Construction
+## [Sentiment Analysis and Demand Signal Construction](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Reddit%20scraper)
 
 Building on the Reddit scraping pipeline, this phase transforms unstructured fan discussions into structured demand signals that can be used for pricing strategy. Using Aspect-Based Sentiment Analysis (ABSA), we extract not only overall sentiment but also the specific drivers of engagement, such as performance, controversy, and brand-related discussions.
 
 The process begins by scanning Reddit post titles for predefined aspects (e.g., driver, win, crash, hype). When an aspect is detected, a contextual window of surrounding words is analyzed to compute a sentiment polarity score. These aspect-level sentiments are then weighted by engagement (upvotes) to reflect both intensity and visibility of discussion. Finally, results are aggregated at the race level to construct composite metrics including Hype Score, Controversy Score, and an overall Demand Score.
 
-## Demand Signal Insights
+## [Demand Signal Insights](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs)
 **Demand Signal by Race**
 ![Demand Signal](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Reddit%20Sentiment%20Analysis/sentiment_graphs/demand_signal_by_race.png)
 
@@ -103,9 +103,11 @@ Aspect-level sentiment reveals that performance-related topics such as â€œwin,â€
 
 Comparing sentiment with race performance shows a weak but observable relationship: strong performance can generate positive sentiment, but not consistently across all races. This suggests that narrative, media coverage, and unexpected events also play a role in shaping demand beyond pure results.
 
-### Network Analysis Insights
+## [Network Analysis Insights](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Reddit%20Sentiment%20Analysis/network_graphs)
 **Driver Relationship Network**
 ![Network Graph](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Reddit%20Sentiment%20Analysis/network_graphs/f1_relationship_graph.png)
+
+This network graph shows how frequently drivers and teams are mentioned together, with larger nodes indicating higher visibility and more central roles in fan discussions. Key drivers like Verstappen, Norris, and Piastri sit at the center of dense connections, suggesting they dominate conversation and act as primary drivers of overall fan attention.
 
 **Gephi Network Model**
 ![Gephi Graph](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Reddit%20Sentiment%20Analysis/network_graphs/gephi_visual_model.png)
