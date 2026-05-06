@@ -28,7 +28,7 @@ This section focuses on the historical price dynamics, demographic distributions
 - **Business Value:** Provides the empirical evidence of how prices have historically behaved (or failed to behave) during events. Analyzing past price fluctuations and their impact on rank/demand helps establish the elasticity coefficients required for the real-time pricing engine's logic flow.
 
 #### Visualization: Historical Price Dynamics
-This chart maps the historical price fluctuations of top F1 merchandise relative to major race weekends. The data reveals that retail prices have remained largely static despite massive demand surges during races, highlighting a significant "surplus capture failure" and lost margin opportunity for retailers.
+This chart maps the historical price fluctuations of top F1 merchandise relative to major race weekends. The data reveals that retail prices have remained largely static despite massive demand surges during races, highlighting a significant "surplus capture failure" and lost margin opportunity for retailers. Furthermore, the analysis indicates that more popular F1 teams exhibit greater price volatility, as they more aggressively utilize dynamic pricing methods to capitalize on high-velocity fan interest.
 ![Historical Price Dynamics](https://raw.githubusercontent.com/coconutcacti16/WebAnalytics-Final/main/F1%20Product%20Analysis%20&%20Visuals/combined_historical_price_dynamics.png)
 
 #### Visualization: Gender Distribution Trends
