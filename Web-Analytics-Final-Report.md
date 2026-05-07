@@ -2,6 +2,14 @@
 
 The Web Analytics Final Project addresses the business problem of structural revenue loss due to static pricing during high-velocity events. By creating an event-outcome data fusion architecture, we can shift to dynamic pricing based on real-time demand triggers. The following sections detail the data sources, analytical models, and scraping tools developed to solve this business problem.
 
+## Project Design and Analytical Framework
+
+The project was built using two primary data sources: competitor e-commerce data and Formula 1 event data. Product-level information such as pricing, availability, and retailer activity was collected through web scraping, while Formula 1 race schedules, results, standings, and event outcomes were integrated through external APIs. Online discussions from platforms such as Reddit were also incorporated to capture consumer sentiment and fan engagement surrounding major race events.
+
+To prepare the data for analysis, multiple datasets were merged using date-based joins to align pricing behavior with Formula 1 event timelines. Scraped data was cleaned and standardized to create a unified dataset containing pricing metrics, race outcomes, and sentiment indicators. Event windows were then established across pre-race, race week, and post-race periods to isolate changes in consumer demand and pricing behavior over time.
+
+Several analytical techniques were applied to identify trends and business insights. Time-series analysis was used to detect pricing fluctuations and demand patterns, while sentiment analysis measured fan engagement across online discussions. Additional feature engineering and KPI tracking allowed the project to evaluate retailer responsiveness, demand spike duration, and whether pricing strategies appeared proactive or reactive following major Formula 1 events.
+
 ## [F1 Schedule, Placement, and Products Scraper](https://github.com/coconutcacti16/WebAnalytics-Final/tree/main/F1%20Schedule:Placement:Products%20scraper)
 
 This folder contains the tactical tools used to construct the foundational datasets connecting physical products to real-world racing events.
